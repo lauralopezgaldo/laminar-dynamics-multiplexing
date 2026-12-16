@@ -28,7 +28,7 @@ if __name__ == "__main__":
     mean_angle = data_simulated['median_deg'][:, idx]  # median but ok
     q75 = data_simulated['q75_deg'][:, idx].squeeze()
     q95 = data_simulated['q95_deg'][:, idx].squeeze()
-    dimensions = data_simulated['dimensions']
+    dimensions = data_simulated['dimensions'].squeeze()
 
     # --------------------------------------------------
     # 2. REAL DATA - load the estimated multiplexing angles
